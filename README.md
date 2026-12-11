@@ -1,4 +1,6 @@
-Name : SHUAIB AHMED        Registration Number:   24UG00560
+Name : SHUAIB AHMED        
+
+Registration Number:   24UG00560
 
 
 # TechHub
