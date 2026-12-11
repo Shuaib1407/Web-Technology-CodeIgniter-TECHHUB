@@ -1,3 +1,6 @@
+Name : SHUAIB AHMED        Registration Number:   24UG00560
+
+
 # TechHub
 
 TechHub is a technology-news website built with CodeIgniter 4 and PHP. Visitors can read articles, while registered users can publish and manage their own articles and update their profile.
