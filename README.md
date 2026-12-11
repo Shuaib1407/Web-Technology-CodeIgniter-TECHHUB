@@ -16,7 +16,6 @@ TechHub is a technology-news website built with CodeIgniter 4 and PHP. Visitors 
 - CodeIgniter 4
 - PHP 8.2+
 - MySQL
-- HTML and CSS
 
 ## Run locally
 
